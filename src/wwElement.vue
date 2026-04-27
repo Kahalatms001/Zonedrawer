@@ -153,8 +153,8 @@ export default {
             lng: Number(props.content?.mapCenterLng ?? 153.4),
           },
           zoom: Number(props.content?.mapZoom ?? 10),
-          mapTypeControl: true,
-          fullscreenControl: true,
+          mapTypeControl: false,
+          fullscreenControl: false,
           streetViewControl: false,
         }
         // mapId is required for AdvancedMarkerElement
@@ -493,7 +493,7 @@ export default {
   &__toolbar {
     display: flex;
     gap: 8px;
-    padding: 10px 12px;
+    padding: 6px 12px;
     border-bottom: 1px solid #e8eaed;
     flex-shrink: 0;
     flex-wrap: wrap;
@@ -501,7 +501,7 @@ export default {
   }
 
   &__btn {
-    padding: 8px 20px;
+    padding: 6px 18px;
     font-weight: 600;
     border: 1.5px solid #dadce0;
     background: #ffffff;
@@ -547,7 +547,7 @@ export default {
   }
 
   &__status {
-    padding: 8px 12px;
+    padding: 5px 12px;
     font-size: 13px;
     border-top: 1px solid #e8eaed;
     flex-shrink: 0;

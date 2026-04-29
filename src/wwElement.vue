@@ -103,10 +103,8 @@ export default {
     }))
 
     // ── WeWeb helpers ─────────────────────────────────────────────────────────
-    /* wwEditor:start */
     function getWindow() { return wwLib?.getFrontWindow?.() ?? window }
     function getDocument() { return wwLib?.getFrontDocument?.() ?? document }
-    /* wwEditor:end */
 
     // ── Google Maps loader ────────────────────────────────────────────────────
     async function loadGoogleMaps(apiKey) {
